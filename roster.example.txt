@@ -1,0 +1,6 @@
+# 교육생 명단 예시. 이 파일을 roster.txt로 복사한 뒤 실제 이름으로 바꾸세요.
+#   cp roster.example.txt roster.txt
+# 한 줄에 이름 하나(성 포함). '#' 뒤는 주석. roster.txt는 git에 올라가지 않습니다.
+김민수
+이서연
+박준

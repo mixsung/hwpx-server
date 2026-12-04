@@ -11,3 +11,10 @@ dependencies = [
 
 [tool.uv]
 package = false   # 설치할 라이브러리가 아니라 스크립트 모음이라는 표시
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
