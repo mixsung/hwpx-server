@@ -1,0 +1,6 @@
+.venv/
+out/
+__pycache__/
+# 서명이 들어 있는 템플릿·결과물은 저장소에 올리지 않는다
+*.hwpx
+profile.json

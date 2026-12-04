@@ -1,0 +1,13 @@
+[project]
+name = "hwpx-worklog"
+version = "0.2.0"
+description = "코디세이 퍼실리테이터 일일업무일지 HWPX 자동화"
+requires-python = ">=3.10"
+dependencies = [
+    "lxml>=5.0",          # fill_hwpx.py: XML 트리 편집
+    "pillow>=10",         # make_template_from_filled.py: 빈 미리보기 그림
+    "tzdata; sys_platform == 'win32'",  # 윈도우에는 시간대 DB가 없어서 Asia/Seoul을 못 찾음
+]
+
+[tool.uv]
+package = false   # 설치할 라이브러리가 아니라 스크립트 모음이라는 표시
